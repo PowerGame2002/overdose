@@ -386,7 +386,7 @@ pub(super) const PAIRS: &[(&str, &str)] = &[
     ("Water wave simulation", "Hullámszimuláció"),
     ("Weapon Wheel / Loadout (LB)", "Fegyverkerék / felszerelés (LB)"),
     ("Weapon texture limit", "Fegyverek textúrakorlátja"),
-    ("What generates the pictures between the title's frames: NVIDIA DLSS frame generation (Streamline; RTX 40/50 or MFG-Unlocker), AMD FSR (2x on any card), or Intel XeSS (2x on NVIDIA/AMD, 2x-4x on Intel Arc; libxess_fg.dll + libxell.dll in xess\\ beside vodka.exe; takes effect on restart).", "Mi generálja a képeket a játék képkockái közé: NVIDIA DLSS képkocka-generálás (Streamline; RTX 40/50 vagy MFG-Unlocker), AMD FSR (bármely kártyán 2x) vagy Intel XeSS (NVIDIA/AMD kártyán 2x, Intel Arcon 2x-4x; a libxess_fg.dll és a libxell.dll a vodka.exe melletti xess\\ mappában; újraindítás után él)."),
+    ("What generates the pictures between the title's frames: NVIDIA DLSS frame generation (Streamline; RTX 40/50 or MFG-Unlocker), AMD FSR (2x on any card), or Intel XeSS (2x on NVIDIA/AMD, 2x-4x on Intel Arc; libxess_fg.dll + libxell.dll in xess\\ beside overdose.exe; takes effect on restart).", "Mi generálja a képeket a játék képkockái közé: NVIDIA DLSS képkocka-generálás (Streamline; RTX 40/50 vagy MFG-Unlocker), AMD FSR (bármely kártyán 2x) vagy Intel XeSS (NVIDIA/AMD kártyán 2x, Intel Arcon 2x-4x; a libxess_fg.dll és a libxell.dll a overdose.exe melletti xess\\ mappában; újraindítás után él)."),
     ("Wheel weapon switch", "Fegyverváltás görgővel"),
     ("Width of the water reflection.", "A víz tükröződésének szélessége."),
     ("Window mode", "Ablakmód"),

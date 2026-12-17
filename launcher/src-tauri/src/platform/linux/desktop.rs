@@ -21,7 +21,7 @@ pub(crate) fn check_desktop() -> Result<()> {
     };
     ensure!(
         display || default_wayland(),
-        "OVERDOSE needs a graphical desktop session. Open vodka-launcher from your desktop or use bash linux/run.sh --help for command-line options."
+        "OVERDOSE needs a graphical desktop session. Open overdose-launcher from your desktop or use bash linux/run.sh --help for command-line options."
     );
     Ok(())
 }

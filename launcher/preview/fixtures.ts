@@ -63,7 +63,7 @@ const defaultLaunch = {
 const config = {
   paths: {
     gameDir: GAME,
-    larpExe: `${VODKA}\\vodka.exe`,
+    larpExe: `${VODKA}\\overdose.exe`,
     dataDir: `${VODKA}\\data`,
     cacheDir: `${VODKA}\\cache`,
     bindings: `${GAME}\\bindings.ini`,
@@ -80,14 +80,14 @@ const config = {
 // platform::capabilities() for Windows (src-tauri/src/platform/mod.rs)
 const platform = {
   updateMode: 'automatic',
-  archive: 'vodka-win64.zip',
+  archive: 'overdose-win64.zip',
   profile: true,
   agility: true,
   shortcut: true,
   requiredChecks: ['cpu', 'gamefiles', 'shaders'],
   actions: ['play', 'shaders', 'profile', 'update'],
   runtimeDir: VODKA,
-  core: `${VODKA}\\vodka.exe`,
+  core: `${VODKA}\\overdose.exe`,
   shaderDir: `${VODKA}\\shaders`,
   dataDir: `${VODKA}\\data`,
   cacheDir: `${VODKA}\\cache`,
@@ -227,7 +227,7 @@ const update = {
   releaseName: updateAvailable ? 'VODKA 0.7.7' : 'VODKA 0.7.6',
   releaseUrl: 'https://github.com/example/vodka/releases/tag/v0.7.7',
   notes: updateAvailable ? '- Faster shader preparation\n- Fixes rain flicker with Frame Generation' : '',
-  assetUrl: updateAvailable ? 'https://github.com/example/vodka/releases/download/v0.7.7/vodka-win64.zip' : null,
+  assetUrl: updateAvailable ? 'https://github.com/example/vodka/releases/download/v0.7.7/overdose-win64.zip' : null,
   assetSize: updateAvailable ? 48_234_112 : null,
   checksumsUrl: null,
   source: 'GitHub',

@@ -13,9 +13,9 @@ Virage uses external tools, optionally comparing against -VirageBaselineRun.
 .EXAMPLE
 .\scripts\verify-release-gate.ps1 -TargetDir F:\DevCaches\vodka-gate
 .EXAMPLE
-.\scripts\verify-release-gate.ps1 -Mode Full -ExePath F:\Build\vodka.exe -BenchScript F:\Tools\Run-Bench.ps1 -CacheSeed F:\Seeds\v0.7.5
+.\scripts\verify-release-gate.ps1 -Mode Full -ExePath F:\Build\overdose.exe -BenchScript F:\Tools\Run-Bench.ps1 -CacheSeed F:\Seeds\v0.7.5
 .EXAMPLE
-.\scripts\verify-release-gate.ps1 -Mode Full -ExePath F:\Build\vodka.exe -Virage -CacheSeed F:\Seeds\v0.7.5 -VirageBaselineRun F:\Runs\reference
+.\scripts\verify-release-gate.ps1 -Mode Full -ExePath F:\Build\overdose.exe -Virage -CacheSeed F:\Seeds\v0.7.5 -VirageBaselineRun F:\Runs\reference
 #>
 [CmdletBinding()]
 param(
@@ -125,7 +125,7 @@ function Read-BenchResult([string[]]$Lines, [int]$Rain, [int[]]$GpuSamples) {
 }
 
 function Invoke-WithCache([scriptblock]$Action) {
-    if (Get-Process -Name 'vodka', 'vodka-launcher', 'larp' -ErrorAction SilentlyContinue) {
+    if (Get-Process -Name 'overdose', 'overdose-launcher', 'larp' -ErrorAction SilentlyContinue) {
         throw 'Exit the active session before benchmarking.'
     }
     $bytes = (Get-ChildItem -LiteralPath $CacheSeed -Recurse -File -Force | Measure-Object Length -Sum).Sum
@@ -373,7 +373,7 @@ try {
     }
     New-Item -ItemType Directory -Force -Path $env:TEMP | Out-Null
 
-    Invoke-Suite 'larp' @('--bin', 'vodka') 'rain::'
+    Invoke-Suite 'larp' @('--bin', 'overdose') 'rain::'
     Invoke-Suite 'larp-gpu' @('--test', 'v072_cache_compat') ''
     foreach ($filter in @('barriers::', 'descriptor::', 'framewarp::', 'overlay::', 'pipeline::', 'list::', 'draw::')) {
         Invoke-Suite 'larp-gpu' @('--lib') $filter

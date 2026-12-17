@@ -27,7 +27,7 @@ Until the first release, every push builds a portable package: open the latest s
 
 ## Quick start
 
-1. Start the launcher (the files are still named `vodka-launcher.exe` and `vodka.exe`; they will be renamed).
+1. Start `overdose-launcher.exe` (keep it beside `overdose.exe`).
 2. On **Play**, choose your game folder, then install the recommended files under **Runtimes**.
 3. Press **Play**. In the game, **F10** opens the settings, **F9** the performance panel.
 
