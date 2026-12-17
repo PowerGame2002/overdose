@@ -35,7 +35,9 @@ jobs:
       - name: Install pnpm
         run: npm install --global pnpm@11.21.0
       - name: Rust toolchain (rust-toolchain.toml)
-        run: rustup show active-toolchain || rustup toolchain install
+        run: |
+          rustup toolchain install
+          cargo --version
       - name: Build the portable package
         run: .\scripts\build-release.ps1 -SkipInstaller
       - name: Keep the package
